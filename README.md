@@ -32,4 +32,3 @@ Raw scRNA-seq → Meta-Agent → Genomic Transformer → Reward Engine → Lever
 
 ## License
 
-MIT
