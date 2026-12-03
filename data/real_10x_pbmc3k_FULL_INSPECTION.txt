@@ -1,0 +1,142 @@
+====================================================================================================
+REAL 10X GENOMICS PBMC 3K DATASET - COMPLETE FILE INSPECTION REPORT
+File: /mnt/bigdrive/projects/bio-sia/data/real_10x_pbmc3k.h5ad
+====================================================================================================
+
+1. ANNDATA CONTAINER STRUCTURE:
+AnnData object with n_obs × n_vars = 2700 × 32738
+    var: 'gene_ids'
+    layers: None (.X)
+
+2. DATASET DIMENSIONS & SUMMARY:
+ - Number of sequenced human cells (n_obs): 2,700
+ - Number of measured human genes (n_vars): 32,738
+ - Total elements in matrix: 88,392,600
+ - Non-zero expressed gene counts: 2,286,884
+ - True Sparsity (dropout rate): 97.41%
+
+3. INTERNAL HDF5 BINARY HIERARCHY TREE:
+   ├── /X (Group)
+   ├── /X/data (Dataset)
+   ├── /X/indices (Dataset)
+   ├── /X/indptr (Dataset)
+   ├── /layers (Group)
+   ├── /obs (Group)
+   ├── /obs/index (Group)
+   ├── /obs/index/mask (Dataset)
+   ├── /obs/index/values (Dataset)
+   ├── /obsm (Group)
+   ├── /obsp (Group)
+   ├── /uns (Group)
+   ├── /var (Group)
+   ├── /var/gene_ids (Group)
+   ├── /var/gene_ids/mask (Dataset)
+   ├── /var/gene_ids/values (Dataset)
+   ├── /var/index (Group)
+   ├── /var/index/mask (Dataset)
+   ├── /var/index/values (Dataset)
+   ├── /varm (Group)
+   ├── /varp (Group)
+
+4. TOP 25 HIGHEST EXPRESSED HUMAN GENES IN PBMC:
+Gene Symbol      Ensembl ID  Total mRNA Counts % Cells Expressing
+     MALAT1 ENSG00000251562             161685             100.0%
+     TMSB4X ENSG00000205542             124210             100.0%
+        B2M ENSG00000166710             121363             100.0%
+      RPL10 ENSG00000147403              88517              99.8%
+      RPL13 ENSG00000167526              77111              99.7%
+     RPL13A ENSG00000142541              76843              99.9%
+        FTL ENSG00000087086              74702              98.7%
+       RPS2 ENSG00000140988              65155              99.7%
+       RPS6 ENSG00000137154              62546              99.5%
+       FTH1 ENSG00000167996              57341              98.8%
+      RPS18 ENSG00000231500              55413              99.6%
+      RPL11 ENSG00000142676              51634              99.6%
+      RPL32 ENSG00000144713              51592              99.6%
+       RPS3 ENSG00000149273              51025              99.4%
+      RPL19 ENSG00000108298              49028              99.4%
+      RPS12 ENSG00000112306              48256              99.3%
+      RPLP1 ENSG00000137818              47450              99.7%
+       ACTB ENSG00000075624              47363              99.1%
+       RPL3 ENSG00000100316              47212              99.5%
+      RPS27 ENSG00000177954              45094              99.3%
+      RPS19 ENSG00000105372              43858              99.3%
+      RPS14 ENSG00000164587              43308              99.6%
+     EEF1A1 ENSG00000156508              41904              98.9%
+     RPL18A ENSG00000105640              40979              99.3%
+     MT-CO1 ENSG00000198804              39191              99.5%
+
+5. IMMUNE MARKER PROFILES (25 EXAMPLE CELLS):
+                  CD3D  CD3E  CD4  CD8A  MS4A1  CD19  NKG7  GNLY  CST3   LYZ  PPBP
+index                                                                             
+AAACATACAACCAC-1   4.0   2.0  0.0   1.0    0.0   0.0   0.0   0.0   0.0   1.0   0.0
+AAACATTGAGCTAC-1   0.0   0.0  0.0   0.0    6.0   0.0   1.0   0.0   1.0   3.0   0.0
+AAACATTGATCAGC-1  10.0   2.0  0.0   0.0    0.0   0.0   0.0   1.0   1.0   2.0   0.0
+AAACCGTGCTTCCG-1   0.0   0.0  0.0   0.0    0.0   0.0   1.0   0.0  22.0  24.0   1.0
+AAACCGTGTATGCG-1   0.0   0.0  0.0   0.0    0.0   0.0  11.0   3.0   0.0   0.0   0.0
+AAACGCACTGGTAC-1   1.0   2.0  0.0   0.0    0.0   0.0   0.0   0.0   0.0   1.0   0.0
+AAACGCTGACCAGT-1   2.0   0.0  0.0   0.0    0.0   0.0   5.0   5.0   0.0   1.0   0.0
+AAACGCTGGTTCTT-1   3.0   2.0  0.0   1.0    0.0   0.0   2.0   0.0   0.0   1.0   0.0
+AAACGCTGTAGCCA-1   1.0   1.0  0.0   0.0    1.0   0.0   1.0   1.0   0.0   0.0   0.0
+AAACGCTGTTTCTG-1   0.0   0.0  0.0   0.0    1.0   0.0   0.0   0.0   8.0   3.0   0.0
+AAACTTGAAAAACG-1   0.0   1.0  0.0   0.0    1.0   0.0   0.0   0.0   0.0   1.0   0.0
+AAACTTGATCCAGA-1   2.0   3.0  0.0   0.0    0.0   0.0   0.0   0.0   0.0   0.0   0.0
+AAAGAGACGAGATA-1   7.0   1.0  0.0   0.0    0.0   0.0   0.0   0.0   0.0   2.0   0.0
+AAAGAGACGCGAGA-1   1.0   0.0  0.0   0.0    0.0   0.0   0.0   1.0  13.0  55.0   0.0
+AAAGAGACGGACTT-1   0.0   1.0  0.0   1.0    0.0   0.0   3.0   0.0   0.0   0.0   0.0
+AAAGAGACGGCATT-1   0.0   0.0  0.0   0.0    0.0   0.0   0.0   0.0   0.0   1.0   0.0
+AAAGATCTGGGCAA-1   1.0   0.0  0.0   0.0    0.0   0.0   0.0   0.0   6.0  21.0   0.0
+AAAGCAGAAGCCAT-1   3.0   0.0  0.0   0.0    0.0   0.0   2.0   0.0   0.0   2.0   0.0
+AAAGCAGATATCGG-1   0.0   0.0  0.0   0.0    0.0   0.0   2.0   0.0  35.0  47.0   0.0
+AAAGCCTGTATGCG-1   2.0   4.0  0.0   0.0    0.0   0.0   0.0   1.0   0.0   1.0   0.0
+AAAGGCCTGTCTAG-1   3.0   3.0  0.0   1.0   36.0   0.0   2.0   1.0   0.0   1.0   0.0
+AAAGTTTGATCACG-1   0.0   0.0  0.0   0.0    1.0   0.0   0.0   0.0   0.0   1.0   0.0
+AAAGTTTGGGGTGA-1   0.0   0.0  0.0   0.0    2.0   0.0   0.0   2.0   1.0   2.0   0.0
+AAAGTTTGTAGAGA-1   0.0   1.0  0.0   0.0    0.0   0.0   0.0   0.0   0.0   1.0   0.0
+AAAGTTTGTAGCGT-1   0.0   0.0  0.0   0.0    0.0   0.0   0.0   0.0   7.0  63.0   0.0
+
+6. FIRST 20 CELL BARCODES (adata.obs_names):
+   [01] AAACATACAACCAC-1
+   [02] AAACATTGAGCTAC-1
+   [03] AAACATTGATCAGC-1
+   [04] AAACCGTGCTTCCG-1
+   [05] AAACCGTGTATGCG-1
+   [06] AAACGCACTGGTAC-1
+   [07] AAACGCTGACCAGT-1
+   [08] AAACGCTGGTTCTT-1
+   [09] AAACGCTGTAGCCA-1
+   [10] AAACGCTGTTTCTG-1
+   [11] AAACTTGAAAAACG-1
+   [12] AAACTTGATCCAGA-1
+   [13] AAAGAGACGAGATA-1
+   [14] AAAGAGACGCGAGA-1
+   [15] AAAGAGACGGACTT-1
+   [16] AAAGAGACGGCATT-1
+   [17] AAAGATCTGGGCAA-1
+   [18] AAAGCAGAAGCCAT-1
+   [19] AAAGCAGATATCGG-1
+   [20] AAAGCCTGTATGCG-1
+
+7. FIRST 20 GENES & ENSEMBL IDS (adata.var):
+   [01] MIR1302-10         -> ENSG00000243485
+   [02] FAM138A            -> ENSG00000237613
+   [03] OR4F5              -> ENSG00000186092
+   [04] RP11-34P13.7       -> ENSG00000238009
+   [05] RP11-34P13.8       -> ENSG00000239945
+   [06] AL627309.1         -> ENSG00000237683
+   [07] RP11-34P13.14      -> ENSG00000239906
+   [08] RP11-34P13.9       -> ENSG00000241599
+   [09] AP006222.2         -> ENSG00000228463
+   [10] RP4-669L17.10      -> ENSG00000237094
+   [11] OR4F29             -> ENSG00000235249
+   [12] RP4-669L17.2       -> ENSG00000236601
+   [13] RP5-857K21.15      -> ENSG00000236743
+   [14] RP5-857K21.1       -> ENSG00000231709
+   [15] RP5-857K21.2       -> ENSG00000235146
+   [16] RP5-857K21.3       -> ENSG00000239664
+   [17] RP5-857K21.4       -> ENSG00000230021
+   [18] RP5-857K21.5       -> ENSG00000223659
+   [19] OR4F16             -> ENSG00000185097
+   [20] RP11-206L10.3      -> ENSG00000235373
+
+====================================================================================================

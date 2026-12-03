@@ -1,0 +1,30 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+tmp/
+*.log
+.DS_Store
+
+# Large datasets
+*.h5ad
+*.h5
+*.loom
+
+# Generated outputs
+outputs/
+
+# Environment variables
+.env
